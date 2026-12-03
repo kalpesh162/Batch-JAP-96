@@ -11,7 +11,11 @@ class Chanting  {
                   x++;
 		  	 }	
 
-
+		  	 int y=1;
+		  	 while(y<=108){
+                  System.out.println("Mantra 2");	
+                  y++;
+		  	 }	
 
 		  	time++;
 		  }
